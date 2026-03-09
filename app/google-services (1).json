@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443652522287",
+    "project_id": "mealplannerapp-3fdad",
+    "storage_bucket": "mealplannerapp-3fdad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443652522287:android:dd806b6fc6cd027bd3e1da",
+        "android_client_info": {
+          "package_name": "com.sifedin.mealplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkO8Vlmt3Mf4Sz16Uhsj1_c_j42jK5r4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
